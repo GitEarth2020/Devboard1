@@ -1,0 +1,7 @@
+services:
+  frontend:
+    image: learndockerbishnu/devboard-fe-master:latest
+    container_name: devboard-frontend
+    ports:
+      - "8080:80"
+    restart: unless-stopped
